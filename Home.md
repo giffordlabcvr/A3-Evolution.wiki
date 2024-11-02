@@ -1,11 +1,7 @@
-Welcome to the A3-Evolution wiki!
 
 # A3-Evolution
 
-Comparative evolutionary analysis of APOBEC3 genes  
-[Download](https://github.com/giffordlabcvr/A3-Evolution/zipball/master) | [View on GitHub](https://github.com/giffordlabcvr/A3-Evolution)
-
----
+Welcome to the A3-Evolution wiki!
 
 ### Description
 
