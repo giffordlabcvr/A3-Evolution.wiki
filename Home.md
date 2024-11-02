@@ -54,14 +54,6 @@ Scripts used in the analysis can be found [here](https://github.com/giffordlabcv
 
 ---
 
-### Contributors
-
-- Jumpei Ito ([jampei0513@yahoo.co.jp](mailto:jampei0513@yahoo.co.jp))
-- Robert J. Gifford ([robert.gifford@glasgow.ac.uk](mailto:robert.gifford@glasgow.ac.uk))
-- Kei Sato
-
----
-
 ### Related Publications
 
 - **Ito J, Gifford RJ, and Kei Sato** (2019)  
