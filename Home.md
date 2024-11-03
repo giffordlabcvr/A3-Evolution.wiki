@@ -52,17 +52,6 @@ Several distinct categories of MSA are included in this project, each representi
 
 Scripts used in the analysis can be found [here](https://github.com/giffordlabcvr/A3-Evolution/tree/master/scripts).
 
----
-
-### Related Publications
-
-- **Ito J, Gifford RJ, and Kei Sato** (2019)  
-  Retroviruses drive the rapid evolution of mammalian APOBEC3 genes.  
-  *PNAS* [view](https://www.pnas.org/content/early/2019/12/11/1914183116)
-
-- **Zhu H, Dennis T, Hughes J, and RJ Gifford** (2018)  
-  Database-integrated genome screening (DIGS): exploring genomes heuristically using sequence similarity search tools and a relational database.  
-  [preprint](https://www.biorxiv.org/content/early/2018/04/25/246835)
 
 ---
 
