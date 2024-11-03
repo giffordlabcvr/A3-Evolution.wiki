@@ -21,9 +21,9 @@ In some genomes, one or more of the three Z domains has been duplicated. In this
 
 The sequence data in this project have been organized into the following **sources**:
 
-- **ncbi-refseqs**: mRNA [reference sequences](https://github.com/giffordlabcvr/A3-Evolution/blob/master/tabular/a3-side-data.tsv) for A3 genes from distinct species. These [XML-formatted files](https://github.com/giffordlabcvr/A3-Evolution/tree/master/sources/ncbi-refseqs) are downloaded directly from [NCBI](https://www.ncbi.nlm.nih.gov/genbank/) using a GLUE module (see [here](https://github.com/giffordlabcvr/A3-Evolution/blob/master/modules/a3gNcbiImporterReferences.xml)) and are uniquely identified within this project by their [GenBank accession numbers](https://www.ncbi.nlm.nih.gov/Sequin/acc.html).
+- **ncbi-refseqs**: mRNA [reference sequences](https://github.com/giffordlabcvr/A3-Evolution/blob/master/glue-project/tabular/a3-side-data.tsv) for A3 genes from distinct species. These [XML-formatted files](https://github.com/giffordlabcvr/A3-Evolution/tree/master/sources/ncbi-refseqs) are downloaded directly from [NCBI](https://www.ncbi.nlm.nih.gov/genbank/) using a GLUE module (see [here](https://github.com/giffordlabcvr/A3-Evolution/blob/master/glue-project/modules/a3gNcbiImporterReferences.xml)) and are uniquely identified within this project by their [GenBank accession numbers](https://www.ncbi.nlm.nih.gov/Sequin/acc.html).
   
-- **fasta-curated**: A non-redundant set of [loci](https://github.com/giffordlabcvr/A3-Evolution/blob/master/tabular/efv-side-data.tsv) disclosing similarity to A3 Z-domains. These [FASTA sequences](https://github.com/giffordlabcvr/A3-Evolution/tree/master/sources/fasta-curated) have been curated via systematic screening of whole genome sequence (WGS) assemblies using the [DIGS tool](https://giffordlabcvr.github.io/DIGS-tool/). Sequences in this source have unique IDs based on arbitrary numbering.
+- **fasta-curated**: A non-redundant set of [loci](https://github.com/giffordlabcvr/A3-Evolution/blob/master/glue-project/tabular/efv-side-data.tsv) disclosing similarity to A3 Z-domains. These [FASTA sequences](https://github.com/giffordlabcvr/A3-Evolution/tree/master/sources/fasta-curated) have been curated via systematic screening of whole genome sequence (WGS) assemblies using the [DIGS tool](https://giffordlabcvr.github.io/DIGS-tool/). Sequences in this source have unique IDs based on arbitrary numbering.
   
 - **fasta-refseqs**: Reference sequences of A3 genes not included in NCBI (e.g., pseudogenes).
 
@@ -33,7 +33,7 @@ The sequence data in this project have been organized into the following **sourc
 
 Sequences included in this project are linked to auxiliary data in tabular format, which includes:
 
-1. [Sequence-associated metadata](https://github.com/giffordlabcvr/A3-Evolution/blob/master/tabular/a3-side-data.tsv) for the reference mRNA sequences in **ncbi-refseqs**.
+1. [Sequence-associated metadata](https://github.com/giffordlabcvr/A3-Evolution/blob/master/glue-project/tabular/a3-side-data.tsv) for the reference mRNA sequences in **ncbi-refseqs**.
 2. Locus data for the sequences in **fasta-curated**.
 
 ---
